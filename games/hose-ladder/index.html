@@ -40,6 +40,20 @@ h1{margin:0;font-weight:800;font-size:clamp(36px,9vw,60px);line-height:1.08;text
 .shots img{flex:0 0 auto;width:min(72vw,270px);height:auto;border-radius:22px;box-shadow:0 10px 26px rgba(0,0,0,.35);scroll-snap-align:center;background:#f26a1b}
 @media (min-width:900px){.shots{justify-content:center;overflow:visible}.shots img{width:240px}}
 footer{margin-top:22px;font-size:18px;line-height:1.6}
+.more{margin-top:30px;padding:24px 14px 22px;border-radius:28px;background:rgba(120,24,4,.28);border:2px solid rgba(255,255,255,.25)}
+.more h2{margin:0 0 18px;font-weight:800;font-size:clamp(28px,7vw,40px);line-height:1.15;text-shadow:0 3px 0 #8a2608,0 6px 18px rgba(0,0,0,.25)}
+.more-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media (min-width:900px){.more-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}}
+.card{display:flex;flex-direction:column;align-items:center;gap:10px;padding:16px 10px 14px;border-radius:22px;background:#fff;color:#3a1606;box-shadow:0 8px 22px rgba(0,0,0,.28)}
+.card img{width:96px;height:96px;border-radius:22px;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+.card h3{margin:0;font-weight:800;font-size:clamp(20px,5.2vw,24px);line-height:1.2;color:#b8330c}
+.card p{margin:0;font-size:clamp(16px,4.2vw,18px);line-height:1.35;flex:1}
+.card a.get{display:inline-flex;align-items:center;justify-content:center;gap:7px;width:100%;min-height:52px;padding:9px 6px;border-radius:999px;background:#111;color:#ffd646;text-decoration:none;font-weight:800;font-size:clamp(14px,4.4vw,19px);line-height:1.15;border:2px solid #ffd646}
+.card a.get svg{width:22px;height:22px;flex:none}
+.card a.get small{display:block;font-size:.62em;font-weight:600;color:#fff;letter-spacing:.04em}
+.card a.get span{text-align:left;white-space:nowrap}
+.nb{white-space:nowrap}
+.allgames{display:inline-block;margin-top:20px;padding:12px 22px;border-radius:999px;background:#fff;color:#b8330c;font-weight:800;font-size:clamp(19px,5vw,23px);text-decoration:none;box-shadow:0 6px 16px rgba(0,0,0,.25)}
 footer a{color:#fff;text-decoration:underline}
 footer .dev{font-weight:800;font-size:20px}
 </style>
@@ -62,6 +76,37 @@ footer .dev{font-weight:800;font-size:20px}
     <img src="shot-2-kittens.webp" width="540" height="960" alt="Rescue kittens and people" loading="lazy">
     <img src="shot-3-crash.webp" width="540" height="960" alt="Clear car crashes" loading="lazy">
     <img src="shot-4-menu.webp" width="540" height="960" alt="Hose &amp; Ladder main menu" loading="lazy">
+  </section>
+
+  <section class="more" aria-labelledby="more-title">
+    <h2 id="more-title">More games from <span class="nb">P&#8209;Prece Studio</span></h2>
+    <div class="more-grid">
+    <article class="card">
+      <img src="more/tapswap.webp" width="192" height="192" alt="Tap Swap Jigsaw game icon" loading="lazy">
+      <h3>Tap Swap Jigsaw</h3>
+      <p>Tap-to-swap jigsaw puzzle: 50 stages, daily puzzle, time attack. Plays offline.</p>
+      <a class="get" href="https://play.google.com/store/apps/details?id=th.jigsaw.tapswap" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#ffd646" d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg><span><small>GET IT ON</small>Google Play</span></a>
+    </article>
+    <article class="card">
+      <img src="more/dropaboom.webp" width="192" height="192" alt="Dropaboom game icon" loading="lazy">
+      <h3>Dropaboom</h3>
+      <p>Falling block puzzle: clear lines, chain combos, beat bosses. Daily challenges.</p>
+      <a class="get" href="https://play.google.com/store/apps/details?id=th.dropaboom.game" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#ffd646" d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg><span><small>GET IT ON</small>Google Play</span></a>
+    </article>
+    <article class="card">
+      <img src="more/moonpiece.webp" width="192" height="192" alt="Moonpiece Tales game icon" loading="lazy">
+      <h3>Moonpiece Tales</h3>
+      <p>Picture-story jigsaws: 6 tales, 4 levels. Solve a puzzle, unlock the next page!</p>
+      <a class="get" href="https://play.google.com/store/apps/details?id=th.moonpiece.game" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#ffd646" d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg><span><small>GET IT ON</small>Google Play</span></a>
+    </article>
+    <article class="card">
+      <img src="more/bunkerfront.webp" width="192" height="192" alt="Bunkerfront game icon" loading="lazy">
+      <h3>Bunkerfront</h3>
+      <p>Tower defense: build gun nests, upgrade 8 guns, beat bosses, call airstrikes.</p>
+      <a class="get" href="https://play.google.com/store/apps/details?id=th.bunkerfront.game" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#ffd646" d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z"/></svg><span><small>GET IT ON</small>Google Play</span></a>
+    </article>
+    </div>
+    <a class="allgames" href="https://play.google.com/store/apps/developer?id=Pawinee+Software" target="_blank" rel="noopener">See all our games on Google Play</a>
   </section>
 
   <footer>
